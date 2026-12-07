@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<kcd_mod>
+  <info>
+    <name>无限耐久与保鲜 - Infinite Durability &amp; Freshness</name>
+    <modid>infinite_durability_freshness</modid>
+    <description>玩家及坐骑装备（武器、弓弩火铳、护甲、盾牌、衣物、鞋子、火把、马具）无限耐久不磨损，且拦截昏迷掉耐久；全部食物与鲜草药在背包、马背、储物箱中永不腐烂。保留敌人护甲正常破损、磨刀石/打铁与脏污机制，隐藏且非持久化 Buff，卸载无存档残留。Prevents durability loss for player and horse gear (weapons, armor, clothes, shoes, torches, horse tack) including unconsciousness wear, and stops all food and fresh herbs from spoiling in any container. Enemy gear degrades normally; clean uninstall with no save bloat.</description>
+    <author>心霖の雨</author>
+    <version>1.0.0</version>
+    <created_on>2026-12-07</created_on>
+    <modifies_level>false</modifies_level>
+    <dependencies>
+    </dependencies>
+  </info>
+</kcd_mod>

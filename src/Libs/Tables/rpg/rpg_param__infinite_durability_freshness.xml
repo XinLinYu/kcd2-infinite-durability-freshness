@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<database xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="barbora" xsi:noNamespaceSchemaLocation="../database.xsd">
+	<rpg_params version="1">
+		<rpg_param rpg_param_key="ItemMinHealthDecreaseOnConsciousnessLoss" rpg_param_value="0" />
+		<rpg_param rpg_param_key="ItemMaxHealthDecreaseOnConsciousnessLoss" rpg_param_value="0" />
+	</rpg_params>
+</database>

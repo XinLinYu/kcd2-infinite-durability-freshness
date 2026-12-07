@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<database xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="barbora" xsi:noNamespaceSchemaLocation="../database.xsd">
+	<buffs version="1">
+		<buff buff_class_id="15" buff_exclusivity_id="1" buff_id="7f4e9a21-6c3b-4d82-a519-0e3c8b2f4d10" buff_lifetime_id="1" buff_name="idf_infinite_durability_freshness" buff_params="edm=0,wud=0,shd=0,itd=0" buff_ui_visibility_id="0" duration="-1" icon_id="0" implementation="Cpp:Constant" is_persistent="false" />
+	</buffs>
+</database>
