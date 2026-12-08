@@ -138,7 +138,8 @@ infinite_durability_freshness/
 │   ├── Libs/Tables/item/item__infinite_durability_freshness.xml      # Partial-attribute DecayTime=0 table (197 entries)
 │   └── Scripts/Mods/infinite_durability_freshness.lua                # Lifecycle hooks, player/horse buff guard & idf_* commands
 └── workshop/
-    ├── DESCRIPTION_CN_EN.md                                          # Bilingual Steam Workshop description
+    ├── DESCRIPTION_STEAM_BBCODE.txt                                  # Ready-to-paste Steam Workshop BBCode description
+    ├── DESCRIPTION_CN_EN.md                                          # Markdown preview of the bilingual description
     └── preview.jpg                                                   # Steam Workshop cover image (< 1 MB)
 ```
 
@@ -160,7 +161,7 @@ Requires **PowerShell 7 (`pwsh`)** so all `.pak` archives are written in CryPak'
 
 1. Install the official free **Kingdom Come: Deliverance II Modding Tools** (AppID `2429020`) from Steam Library -> **Tools**.
 2. Launch `Tools\SteamWorkshopUploader\SteamWorkshopUploader.exe`.
-3. Point the Mod folder to `dist\infinite_durability_freshness`, select `workshop\preview.jpg` as the preview image, and paste the bilingual description from `workshop\DESCRIPTION_CN_EN.md`.
+3. Point the Mod folder to `dist\infinite_durability_freshness`, select `workshop\preview.jpg` as the preview image, and paste the BBCode description from `workshop\DESCRIPTION_STEAM_BBCODE.txt`.
 
 </details>
 

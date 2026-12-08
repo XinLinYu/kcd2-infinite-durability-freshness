@@ -138,7 +138,8 @@ infinite_durability_freshness/
 │   ├── Libs/Tables/item/item__infinite_durability_freshness.xml      # 从 Data/Tables.pak 提取的 197 条局部属性补丁
 │   └── Scripts/Mods/infinite_durability_freshness.lua                # 生命周期监听、玩家/坐骑挂载与 idf_* 指令
 └── workshop/
-    ├── DESCRIPTION_CN_EN.md                                          # Steam 创意工坊中英双语简介
+    ├── DESCRIPTION_STEAM_BBCODE.txt                                  # 可直接复制粘贴的 Steam 创意工坊 BBCode 双语简介
+    ├── DESCRIPTION_CN_EN.md                                          # 双语简介 Markdown 阅读版
     └── preview.jpg                                                   # Steam 创意工坊封面图（< 1 MB）
 ```
 
@@ -160,7 +161,7 @@ infinite_durability_freshness/
 
 1. 在 Steam 库 -> **工具** 中安装官方免费工具 **Kingdom Come: Deliverance II Modding Tools**（AppID `2429020`）。
 2. 运行其目录下的 `Tools\SteamWorkshopUploader\SteamWorkshopUploader.exe`。
-3. 新建条目，将 Mod 目录指向 `dist\infinite_durability_freshness`，封面图选择 `workshop\preview.jpg`，简介可直接复制 `workshop\DESCRIPTION_CN_EN.md`。
+3. 新建条目，将 Mod 目录指向 `dist\infinite_durability_freshness`，封面图选择 `workshop\preview.jpg`，简介直接全选复制 `workshop\DESCRIPTION_STEAM_BBCODE.txt` 粘贴即可。
 
 </details>
 
